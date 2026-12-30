@@ -1,0 +1,13 @@
+[project]
+name = "agentbench-backend"
+version = "1.0.0"
+description = "AgentBench - Multi-Step AI Agent Evaluation Harness Backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
